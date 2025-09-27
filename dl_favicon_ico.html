@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[NYS Cloud]下载文件</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        p {
+            max-width: 500px;
+        }
+    </style>
+</head>
+<body>
+    <p>[NYS Cloud]正在准备下载文件...</p><br>
+    <p>[NYS Cloud]</p><br>
+    <button id="downloadButton">如果未正常下载，请点击此按钮下载</button>
+    
+    <script>
+        // 创建一个a标签用于下载
+        function downloadFavicon() {
+            const link = document.createElement('a');
+            // 设置下载链接为favicon.ico（从父目录访问）
+            link.href = './favicon.ico';
+            // 设置下载文件名
+            link.download = 'favicon.ico';
+            // 模拟点击下载
+            document.body.appendChild(link);
+            link.click();
+            // 移除临时元素
+            document.body.removeChild(link);
+            // 更新页面提示
+            document.querySelector('p').textContent = '[NYS Cloud]文件下载已开始，请在下载对话框中确认保存。';
+        }
+        
+        // 页面加载后自动触发下载
+        window.addEventListener('load', downloadFavicon);
+        
+        // 为按钮添加点击事件
+        document.getElementById('downloadButton').addEventListener('click', function() {
+            downloadFavicon();
+            // 点击按钮后更新提示
+            document.querySelector('p').textContent = '[NYS Cloud]正在尝试重新下载文件...';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NYS Cloud 引导页</title>
+    <style>
+        body {
+            margin: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        .title {
+            font-size: 48px;
+            font-weight: bold;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            /* 使用CSS动画实现颜色渐变 */
+            animation: colorChange 6s infinite;
+        }
+        @keyframes colorChange {
+            0% { color: blue; }
+            33% { color: green; }
+            66% { color: red; }
+            100% { color: blue; }
+        }
+        .content-container {
+            margin-top: 80px;
+        }
+        .download-text {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        .download-button {
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .download-button:hover {
+            background-color: #45a049;
+        }
+        .download-button:active {
+            background-color: #3e8e41;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">NYS Cloud</div>
+    <div class="content-container">
+        <div class="download-text">1.测试</div>
+        <button class="download-button" onclick="window.location.href='dl_favicon_ico.html'">点击下载</button>
+    </div>
+    <div class="content-container">
+        <div class="download-text">2.下载AirplaneNG</div>
+        <button class="download-button" onclick="window.location.href='dl_ng_apk.html'">点击下载</button>
+    </div>
+</body>
+</html>
