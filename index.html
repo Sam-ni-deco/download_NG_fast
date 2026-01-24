@@ -48,6 +48,24 @@
         .download-button:active {
             background-color: #3e8e41;
         }
+        .server-guide {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        .server-guide h2 {
+            margin-top: 0;
+            font-size: 24px;
+        }
+        .server-guide ul {
+            padding-left: 20px;
+            margin: 0;
+        }
+        .server-guide li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
     </style>
 </head>
 <body>
@@ -59,6 +77,14 @@
     <div class="content-container">
         <div class="download-text">2.下载AirplaneNG</div>
         <button class="download-button" onclick="window.location.href='dl_ng_apk.html'">点击下载</button>
+    </div>
+    <div class="content-container server-guide">
+        <h2>我的世界 Java 版服务器常见功能说明</h2>
+        <ul>
+            <li>OP：可以创建地标。使用代码将 OP 玩家当前位置设置为名称为 [名称] 的地标：<strong>/nyspoint set [名称] [传送代码]</strong></li>
+            <li>玩家可使用 <strong>/nyspoint tp [传送代码]</strong> 传送到传送代码为 [传送代码] 的地标。</li>
+            <li>可使用 <strong>/nyspoint list</strong> 查看所有地标和对应的传送代码。</li>
+        </ul>
     </div>
 </body>
 </html>
